@@ -1,0 +1,280 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+:root{
+    --fonte-topo:"Istok Web", sans-serif;
+    --fonte-banner-butao:"Julius Sans One", sans-serif;
+    --fonte-texto:"League Spartan", sans-serif;
+}
+head{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: rgb(132, 165, 157);
+
+}
+body{
+    font-family: var(--fonte-texto);
+}
+.conteiner{
+    min-width: 1200px;
+    margin: 0;
+}
+.grid-topo{
+     
+    background-color: rgb(247, 237, 226);
+    display: grid;
+    grid-template-columns: 150px 1fr 120px;
+    padding: 10px 40px;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+#cadastro{
+    position: grid;
+    grid-column: 4/4;
+    padding: 5px 15px;
+    margin-left: 10px;
+       
+    
+}
+nav{
+    background-color: rgb(242, 132, 130);
+}
+nav> ul{
+    list-style:none;
+    align-items: center;
+    height: 100%;
+    display:flex;
+    justify-content: space-around;
+    font-size: 1.5rem;
+    
+}
+nav a{
+    font-size: 1.5rem;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+nav{
+    color: rgba(134, 41, 39, 1);
+}
+.icom-topo{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100%;
+}
+#icom{
+    position: grid;
+    width: 200px;
+    height: 40px;
+
+}
+.buscar{
+    left: 40%;
+    width: 626px;
+    background-color: rgb(255, 255, 255);
+    height:40px;
+    padding:10px ;
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    border: 1px solid black;
+    margin-left: 200px;
+    
+}
+
+.busca{
+   background: none;
+   border: 0;
+   outline: 0;
+   font-size: 16px;
+   padding: 0;
+}
+
+.morango-banner{
+    background-color: rgb(245, 202, 195);
+    font-family: var(--fonte-banner-butao);
+}
+#texto-banner{
+    display: inline;
+    margin-bottom: 100px;
+    margin-left: 800px;
+    font-size: 2rem;
+
+}
+.morango1{
+    position: absolute;
+    top: 300px;
+    left:  10px;
+}
+.morango2{
+    position: absolute;
+    bottom: 200px;
+    right: 10px;
+}
+
+.promo-topo{
+    padding: 15px  30px;
+    background-color: rgba(240, 240, 240, 1);
+    box-shadow: 0 6px 10px 0 rgb(131, 131, 131);
+    width: 390px;
+    height: 100px;
+    border-radius: 40px;
+    align-items: center;
+    margin: 0;
+
+}
+.botao-topo{
+    padding: 10px;
+    border-radius: 50px;
+    background-color: rgba(179, 106, 105, 1);
+    color: white;
+    font-family: var(--fonte-banner-butao);
+    font-size: 1rem;
+
+}
+
+.icom-desconto{
+    font-size: 1.5rem;
+}
+.image-posi{
+    position: relative;
+    width: 1200px;
+    height: 677px ;
+    margin: auto;
+}
+.image-prinsipal{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 50px;
+}
+.image1{
+    position: absolute;
+    width: 270px;
+    height: 270px;
+    top: 400px;
+    right: 5px;
+}
+.image2{
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: 450px;
+    left:  300px;
+}   
+.image3{
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: -10px;
+    left: -50px;
+
+}
+.image4{
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    top: 30px;
+    right: 40px;
+
+}
+.texto-sobre-imagem{
+    padding: 15px;
+    text-align: left;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    background-color: rgba(246, 189, 96, 1);
+    color: rgba(107, 112, 92, 1);
+    border-radius: 50px;
+    width: 600px;
+    height: 200px;
+    top: 100px;
+    justify-self: center;
+}
+.botao-blog{
+    padding: 10px;
+    border-radius: 50px;
+    background-color: rgba(179, 106, 105, 1);
+    color: white;
+    font-family: var(--fonte-banner-butao);
+    font-size: 1rem;
+
+}
+.vitrine{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 150px;
+    padding: 50px;
+}
+#promo{
+    display: flex;  
+    font-family: var(--fonte-banner-butao);
+    justify-content: left;
+    align-items: center;
+    padding: 30px;
+    font-size: 2rem;
+    margin: 10px;
+}
+.icom-promo{
+    font-size: 2rem;
+}
+.produto{
+    background-color: rgba(247, 237, 226, 1);
+    padding: 15px;
+    text-align: center;
+    box-shadow: 4px 4px 4px 3px rgba(245, 202, 195, 1);
+}
+.produto-descricao{
+    font-size: 1em;
+    margin: 5px;
+}
+.produto-preco{
+    font-size: 1.5rem;
+    margin: 10px ;
+    text-align: left;
+}
+.botao{
+    padding: 10px;
+    border-radius: 50px;
+    background-color: rgba(179, 106, 105, 1);
+    color: white;
+    font-family: var(--fonte-banner-butao);
+    font-size: 1rem;
+   
+}
+.botao :hover{
+    color: rgba(96, 13, 12, 1);
+}
+.sobrenos{
+      background-color: rgba(107, 112, 92, 1);
+}
+.texto-sobrenos{
+   
+    font-size: 2rem;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin-left: 400px;
+    margin-right: 400px;
+}
+.icom-fim{
+    background-color: rgba(242, 132, 130, 1);
+}
+.texto{
+    text-align: center;
+    font-family: var(--fonte-texto);
+    margin: 100px;
+}
+
+
+
